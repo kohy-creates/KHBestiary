@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "xyz.kohara.khbestiary.mixin",
+	"refmap": "khbestiary.refmap.json",
+	"mixins": [],
+	"client": [],
+	"minVersion": "0.8",
+	"compatibilityLevel": "JAVA_8"
+}

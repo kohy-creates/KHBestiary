@@ -188,8 +188,9 @@ dependencies {
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 
-    implementation fg.deobf("dev.latvian.mods:kubejs-forge:${kubejs_version}")
-    implementation fg.deobf("curse.maven:lootjs-570630:7551186")
+    implementation fg.deobf("curse.maven:kubejs-238086:5853321")
+    implementation fg.deobf("curse.maven:rhino-416294:6186969")
+    implementation fg.deobf("curse.maven:lootjs-570630:6508898")
 
 }
 
